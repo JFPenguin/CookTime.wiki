@@ -8,7 +8,7 @@
 ![Diagrama criticalidad y frecuencia](https://user-images.githubusercontent.com/48813191/87841952-2919d680-c866-11ea-80b8-451e0de27e8b.png)
   
 ## Plan de iteraciones  
-En esta sección se encuentran imágenes ilustrativas de los diferentes sprints realizados, con su fecha de inicio y fin y la lista de issues completas/incompletas. Se realizaron en total cuatro sprints, con la diferencia de que el último sprint sigue activo al momento de la redacción de esta documentación externa y hasta 15 minutos antes de la primera cita de revisión, por lo que se muestran imágenes de su avance y no de su culminación.  
+En esta sección se encuentran imágenes ilustrativas de los diferentes sprints realizados, con su fecha de inicio y fin y la lista de issues completas/incompletas. Se realizaron en total tres sprints, con la diferencia de que el último sprint sigue activo al momento de la redacción de esta documentación externa y hasta 15 minutos antes de la primera cita de revisión, por lo que se muestran imágenes de su avance y no su estado final.  
   
 ### Sprint 1  
 ![sprint1.1](https://user-images.githubusercontent.com/48813191/87842282-8747b900-c868-11ea-901c-3fb6eff478f2.png)
@@ -18,5 +18,10 @@ En esta sección se encuentran imágenes ilustrativas de los diferentes sprints 
 ![sprint2.1](https://user-images.githubusercontent.com/48813191/87842341-1a80ee80-c869-11ea-8f88-629e9cd45242.png)
 ![sprint2.2](https://user-images.githubusercontent.com/48813191/87842385-5d42c680-c869-11ea-8220-363104004c4a.png)
 ![sprint2.3](https://user-images.githubusercontent.com/48813191/87842421-9c711780-c869-11ea-828a-15075b8500cd.png)  
+  
+### Sprint 3  
+![sprint3.1](https://user-images.githubusercontent.com/48813191/87842482-0984ad00-c86a-11ea-87a1-fea2c0115080.png)  
+![sprint3.2](https://user-images.githubusercontent.com/48813191/87842498-28833f00-c86a-11ea-9896-806b3bbb0a90.png)  
+![sprint3.3](https://user-images.githubusercontent.com/48813191/87842519-3c2ea580-c86a-11ea-9819-e17f19a7338c.png)
 
 ## Descomposición de cada user story en tareas
