@@ -122,6 +122,7 @@ Se genera otro request al server, con el ID del usuario principal (loggeado en l
 
 Se utiliza un `Toast` de nombre toast, para notificar al usuario con un mensaje emergente que se le redireccionará a su perfil luego de haber seguido/dejado de seguir a un usuario. En el `Intent` previamente mencionado, se especifican las condiciones para la aplicación antes de redirigirse al perfil: limpia la acumulación de Actividades que el usuario visitó previamente, para evitar que se mostraran con información desactualizada.
 ```csharp
+            ...
                 followUrl = "resources/getUser?id=" + _loggedId;
                 webClient2.Headers[HttpRequestHeader.ContentType] = "application/json";
                 var userJson = webClient2.DownloadString(followUrl);
