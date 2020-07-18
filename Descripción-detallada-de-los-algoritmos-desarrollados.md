@@ -100,3 +100,40 @@ public class DataWriter<T>{
 }
 ```
 # Cliente
+## Condiciones para seguidores y usuarios que se siguen en las actividades de Android.
+Este método consiste de una expresión lambda o método anónimo, se activa al generar un evento de `Click`sobre el botón asignado como `_btnFollow`, que en este caso, se usa al seguir un usuario. Se genera un request al Server, con el ID (email) del usuario que se encuentra logueado actualmente en la aplicación. Este ID es un argumento del objeto `User` que se le pasa a la "actividad" `PrivProfileActivity`, el request tiene el objetivo de seguir al usuario que es el dueño del perfil en el que el usuario principal se encuentra, por lo que el request consiste de los parámetros `_loggedId` y `_user.email`, en el servidor se manejan respuestas a este request que verifican si el usuario principal ya sigue a el usuario objetivo del método. En caso de no seguirlo, el request continúa procesando los argumentos de modo que el `_loggedId` se guarda en la lista de referencias de seguidores del `_user.email`, mientras que este último se guarda en la lista de referencias de "Siguiendo" o "Seguidos" del usuario con email `_loggedId`. En el caso contrario, donde al revisar estas referencias se encuentra que ya existen, se llega a un algoritmo opuesto: se remueven las referencias de ambas listas, para retirar el estado de "seguidor" del `_loggedId` en los seguidores del `_user.email`, y este último se elimina en los "Siguiendo" del usuario principal. 
+
+
+La variable `answer` se utiliza para mostrar el caso que va a suceder con la invocación del método en un eventual click del botón. Se utiliza la notación de `if statement` abreviada, que refleja el siguiente razonamiento: si la respuesta del servidor es 0, el botón muestra el texto `FOLLOW`, si es diferente, muestra `UNFOLLOW`. De forma similar, se maneja esta lógica para el `toastText`, que es el pequeño prompt de Android para dar mensajes rápidos y emergentes al usuario. Se le notifica si al presionar el botón, acaba de dejar de seguir, o seguir al usuario meta de la invocación.
+```csharp
+_btnFollow.Click += (sender, args) =>
+            {
+                using var webClient2 = new WebClient {BaseAddress = "http://" + MainActivity.Ipv4 + ":8080/CookTime_war/cookAPI/"};
+                var followUrl = "resources/followUser?ownEmail=" + _loggedId + "&followingEmail=" + _user.email;
+                webClient2.Headers[HttpRequestHeader.ContentType] = "application/json";
+                var answer = webClient2.DownloadString(followUrl);
+
+                _btnFollow.Text = answer == "0" ? "FOLLOW" : "UNFOLLOW";
+                var toastText = answer == "0" ? "unfollowed" : "followed";
+            ...
+            };
+```
+Se genera otro request al server, con el ID del usuario principal (loggeado en la aplicación) para conseguir su objeto `User` completo, por medio de un archivo `.JSON`, que se inserta en un `Intent` con el objetivo de transferir estos datos a la actividad de su propio perfil, `MyProfileActivity`.
+
+Se utiliza un `Toast` de nombre toast, para notificar al usuario con un mensaje emergente que se le redireccionará a su perfil luego de haber seguido/dejado de seguir a un usuario. En el `Intent` previamente mencionado, se especifican las condiciones para la aplicación antes de redirigirse al perfil: limpia la acumulación de Actividades que el usuario visitó previamente, para evitar que se mostraran con información desactualizada.
+```csharp
+                followUrl = "resources/getUser?id=" + _loggedId;
+                webClient2.Headers[HttpRequestHeader.ContentType] = "application/json";
+                var userJson = webClient2.DownloadString(followUrl);
+
+                Toast toast = Toast.MakeText(this, "User " + toastText + ". Redirecting to MyProfile...", ToastLength.Short);
+                toast.Show();
+
+                Intent intent = new Intent(this, typeof(MyProfileActivity));
+                intent.PutExtra("User", userJson);
+                intent.SetFlags(ActivityFlags.NewTask | ActivityFlags.ClearTask);
+                StartActivity(intent);
+                OverridePendingTransition(Android.Resource.Animation.SlideInLeft,Android.Resource.Animation.SlideOutRight);
+
+            };
+```
