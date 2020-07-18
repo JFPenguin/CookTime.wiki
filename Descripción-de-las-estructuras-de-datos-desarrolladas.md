@@ -8,3 +8,7 @@ Esta estructura se implementa con el objetivo de almacenar los datos de las rece
 
 ## Árbol _Splay_
 Este árbol, como se ha mencionado, es otra variación del árbol binario de búsqueda, se caracteriza porque utiliza las rotaciones _Zig, Zag, Zig Zig y Zag Zag_ para reposicionar los valores contenidos en este, tan cerca de la raíz como sea posible, a medida que se accesan por parte de los usuarios, con el objetivo de mantener la información más frecuentemente utilizada de forma que se requieren menos recursos para acceder a estos. Específicamente, se implementó esta estructura para guardar los datos de negocios/restaurantes, tal que cuando un grupo de usuarios forma una empresa, se almacenan en este los objetos de tipo `Business` y se utilizan sus métodos para buscar los datos de estos negocios.
+
+Igualmente, se repitió la previa utilización de Estructuras de Datos Lineales, únicamente se implementó la Lista Simplemente Enlazada, explicada a continuación.
+## Lista Simplemente Enlazada
+Esta estructura es de las bases para las jerárquicas, ya que es donde se inicia el concepto de la memoria dinámica. De forma similar a los árboles, se basa de Nodos `Node` que almacenan 1. Datos y 2. Referencias a memoria. 
