@@ -6,3 +6,7 @@
   
 ## [Distribución de historias de usuario por criticalidad](https://app.lucidchart.com/invitations/accept/7d1fe2a1-6b25-4b27-b637-0ff3a9f7b3f6)  
 ![Diagrama criticalidad y frecuencia](https://user-images.githubusercontent.com/48813191/87841952-2919d680-c866-11ea-80b8-451e0de27e8b.png)
+  
+## Plan de iteraciones  
+  
+## Descomposición de cada user story en tareas
