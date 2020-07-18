@@ -17,6 +17,9 @@ CookTime es una aplicación de tipo red social para chefs, cocineros aficionados
 
 ## Planificación y administración del proyecto  
   
+### Lista de features e historias de usuario identificados de la especificación  
+
+  
 ## Diagrama de Clases
 
 ## Descripción de las estructuras de datos desarrolladas
