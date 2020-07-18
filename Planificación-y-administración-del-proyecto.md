@@ -8,5 +8,10 @@
 ![Diagrama criticalidad y frecuencia](https://user-images.githubusercontent.com/48813191/87841952-2919d680-c866-11ea-80b8-451e0de27e8b.png)
   
 ## Plan de iteraciones  
+En esta sección se encuentran imágenes ilustrativas de los diferentes sprints realizados, con su fecha de inicio y fin y la lista de issues completas/incompletas. Se realizaron en total cuatro sprints, con la diferencia de que el último sprint sigue activo al momento de la redacción de esta documentación externa y hasta 15 minutos antes de la primera cita de revisión, por lo que se muestran imágenes de su avance y no de su culminación.  
   
+### Sprint 1  
+![sprint1.1](https://user-images.githubusercontent.com/48813191/87842282-8747b900-c868-11ea-901c-3fb6eff478f2.png)
+![sprint1.2](https://user-images.githubusercontent.com/48813191/87842300-ae9e8600-c868-11ea-94f6-dd1f03d86e56.png)
+
 ## Descomposición de cada user story en tareas
