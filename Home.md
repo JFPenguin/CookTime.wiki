@@ -14,5 +14,3 @@ Bienvenido a la wiki del proyecto! en esta página se encuentra todo lo correspo
 
 ## Descripción del problema.
 CookTime es una aplicación de tipo red social para chefs, cocineros aficionados y negocios culinarios. El objetivo es crear una aplicación para unir la comunidad de chefs, que sirva como una red social para cocineros alrededor del mundo, con el fin de compartir recetas y tips gastronómicos. Se implementa mediante la arquitectura _cliente-servidor_ utilizando un *REST* API.
-
-
