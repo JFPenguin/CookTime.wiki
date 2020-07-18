@@ -13,5 +13,8 @@ En esta sección se encuentran imágenes ilustrativas de los diferentes sprints 
 ### Sprint 1  
 ![sprint1.1](https://user-images.githubusercontent.com/48813191/87842282-8747b900-c868-11ea-901c-3fb6eff478f2.png)
 ![sprint1.2](https://user-images.githubusercontent.com/48813191/87842300-ae9e8600-c868-11ea-94f6-dd1f03d86e56.png)
+  
+### Sprint 2  
+![sprint2.1](https://user-images.githubusercontent.com/48813191/87842341-1a80ee80-c869-11ea-8f88-629e9cd45242.png)
 
 ## Descomposición de cada user story en tareas
