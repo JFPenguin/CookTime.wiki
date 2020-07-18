@@ -17,9 +17,8 @@ CookTime es una aplicación de tipo red social para chefs, cocineros aficionados
 
 ## Planificación y administración del proyecto  
   
-### Lista de features e historias de usuario identificados de la especificación  
-As a user, I want to search for different results with certain criteria.
-As a user, I want to see profiles recommendations by rating.
+### [Lista de features e historias de usuario identificados de la especificación](https://dani08.atlassian.net/browse/COOK-65?filter=-4&jql=project%20%3D%20COOK%20AND%20issuetype%20%3D%20Story%20order%20by%20created%20DESC)  
+
   
 ## Diagrama de Clases
 
