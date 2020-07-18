@@ -71,3 +71,6 @@ A continuación se enseñan imágenes de todas las issues en Jira con su respect
 ![imagen](https://user-images.githubusercontent.com/48813191/87843967-d8aa7500-c875-11ea-91ae-4119f81b2cb5.png)
 ![imagen](https://user-images.githubusercontent.com/48813191/87843977-e95aeb00-c875-11ea-8b86-b5cc3cf61fd0.png)
 ![imagen](https://user-images.githubusercontent.com/48813191/87843987-f24bbc80-c875-11ea-9a55-f5c3ccd2ef33.png)
+![imagen](https://user-images.githubusercontent.com/48813191/87844027-258e4b80-c876-11ea-89ae-776d3cb22005.png)
+![imagen](https://user-images.githubusercontent.com/48813191/87844034-2fb04a00-c876-11ea-88cd-5ff6026e3017.png)
+![imagen](https://user-images.githubusercontent.com/48813191/87844039-3fc82980-c876-11ea-8206-6000bc3ac8ab.png)
